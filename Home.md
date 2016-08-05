@@ -1,4 +1,4 @@
-# **Welcome to the 1264D:TheWalrus wiki!**
+# **Welcome to the 1264D:Starstruck wiki!**
 
 ## Current Motor Port Assignments:  
 **2:** Front Right Drive  

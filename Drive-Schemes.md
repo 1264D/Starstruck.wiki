@@ -12,6 +12,10 @@
 * Tank Drive style(Two Remote)
      * Ch2: Right wheels
      * Ch3: Left Wheels
+     * Ch2Xmtr2: Lift Control
+     * Ch3Xmtr3: Manipulator Control
+     * Btn5U: Strafe Left
+     * Btn6U: Strafe Right
 * Arcade Drive
 * Joystick control non-arcade
 * Others?

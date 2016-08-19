@@ -13,7 +13,9 @@
      * Ch2: Right wheels
      * Ch3: Left Wheels
      * Ch2Xmtr2: Lift Control
-     * Ch3Xmtr3: Manipulator Control
+     * Ch3Xmtr2: Manipulator Control
+     * Btn8UXmtr2: Preset Up
+     * Btn8DXmtr2: Preset Down
      * Btn5U: Strafe Left
      * Btn6U: Strafe Right
 * Arcade Drive

@@ -1,6 +1,7 @@
 - [[Home Page|Home]]
 - Current Robot Info
     - [[Function Library|Function-Library]]
+    - [[Drive Schemes|Drive-Schemes]]
     - [[Motor & Sensor Port Assignments|Port-Configurations]]
     - [[To-do list|To-do-list]]
 - Old Robots

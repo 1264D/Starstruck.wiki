@@ -8,40 +8,40 @@
 
 ###AngleToggle2
 **Datatype:** Boolean  
-**Use:** D
+**Use:** Disables lift control while correcting
 
 ###RealAngle
 **Datatype:** Integer  
-**Use:** Request preset angle 
+**Use:** Converts second potentiometer value to the same as potentiometer 1
 
 ###RightJoyMV
 **Datatype:** Integer  
-**Use:** Request preset angle   
+**Use:** Main Controller, Right Joystick, Y axis for JoyClear  
 
 ###RightJoySV
 **Datatype:** Integer  
-**Use:** Request preset angle  
+**Use:** Second Controller, Right Joystick, Y axis for JoyClear  
 
 ###LeftJoyMV
 **Datatype:** Integer  
-**Use:** Request preset angle  
+**Use:** Main Controller, Left Joystick, Y axis for JoyClear  
 
 ###LeftJoySV
 **Datatype:** Integer  
-**Use:** Request preset angle  
+**Use:** Second Controller, Left Joystick, Y axis for JoyClear  
 
 ###LeftJoyMH
 **Datatype:** Integer  
-**Use:** Request preset angle  
+**Use:** Main Controller, Left Joystick, X axis for JoyClear  
 
 ###LeftJoySH
 **Datatype:** Integer  
-**Use:** Request preset angle  
+**Use:** Second Controller, Left Joystick, X axis for JoyClear  
 
 ###RightJoyMH
 **Datatype:** Integer  
-**Use:** Request preset angle  
+**Use:** Main Controller, Right Joystick, X axis for JoyClear  
 
 ###RightJoySH
-**Datatype:** Integer  
-**Use:** Request preset angle  
+**Datatype:** Integer
+**Use:** Second Controller, Right Joystick, X axis for JoyClear  

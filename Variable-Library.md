@@ -1,4 +1,18 @@
-###Arm Angle
+####Table of Contents  
+\- [[ArmAngle|Variable-Library#ArmAngle]]  
+\- [[AngleToggle|Variable-Library#AngleToggle]]  
+\- [[AngleToggle2|Variable-Library#AngleToggle2]]  
+\- [[RealAngle|Variable-Library#RealAngle]]  
+\- [[RightJoyMV|Variable-Library#RightJoyMV]]  
+\- [[RightJoySV|Variable-Library#RightJoySV]]  
+\- [[LeftJoyMV|Variable-Library#LeftJoyMV]]  
+\- [[LeftJoySV|Variable-Library#LeftJoySV]]  
+\- [[LeftJoyMH|Variable-Library#LeftJoyMH]]  
+\- [[LeftJoySH|Variable-Library#LeftJoySH]]  
+\- [[RightJoyMH|Variable-Library#RightJoyMH]]  
+\- [[RightJoySH|Variable-Library#RightJoySH]]  
+
+###ArmAngle
 **Datatype:** Integer  
 **Use:** Request preset angle  
 

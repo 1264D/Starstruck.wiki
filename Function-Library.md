@@ -37,9 +37,9 @@ This function is used to stop to motors from whining when the joysticks are very
       }
 
 Takes Motor Power input and analyzes value
--If within range of -127 and 127, then return normal value
--If below -127, then set to -127
--If above 127, then set to 127
+- If within range of -127 and 127, then return normal value
+- If below -127, then set to -127
+- If above 127, then set to 127
 
 This functions stops code from setting motor power to a value it cannot handle.
 
@@ -63,9 +63,9 @@ This functions stops code from setting motor power to a value it cannot handle.
 	    }
        } 
 
--If potentiometer value is equal to requested angle, finish
--If it is below requested value, increase motor power
--If it is above requested value, decrease motor power
+- If potentiometer value is equal to requested angle, finish
+- If it is below requested value, increase motor power
+- If it is above requested value, decrease motor power
 
 This function controls the preset angles
 
@@ -86,7 +86,7 @@ This function controls the preset angles
 		    motor[Arm2] = -66;
 	      }
         }
--Set potentiometer two to similar values of potentiometer 1
--If the two potentiometers are equal, set motor power back to 0
--If potentiometer 2 is less than potentiometer 1, then increase motor power of Right Tower
--If potentiometer 2 is more than potentiometer 1, then decrease motor power of Right Tower
+- Set potentiometer two to similar values of potentiometer 1
+- If the two potentiometers are equal, set motor power back to 0
+- If potentiometer 2 is less than potentiometer 1, then increase motor power of Right Tower
+- If potentiometer 2 is more than potentiometer 1, then decrease motor power of Right Tower

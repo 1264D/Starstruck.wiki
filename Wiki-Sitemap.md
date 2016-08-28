@@ -1,5 +1,5 @@
-- Home Page
+- [[Home Page|Home]]
 - Current Robot Info
-    - Function Library
-- To-do list
+    - [[Function Library|Function-Library]]
+    - [[To-do list|To-do-list]]
 - Old Robots

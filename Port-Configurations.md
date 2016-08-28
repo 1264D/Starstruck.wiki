@@ -16,9 +16,10 @@
 **I2C 3:** Back Left Drive Motor IME  
 **I2C 4:** Back Right Drive Motor IME  
 
-##Jumpers
+##Jumpers  
+_Bold is default configuration, italics is jumper in configuration_
 
-**Digital 1:** Selects __1__ vs. __2__ Remote Controls   
-**Digital 2:** Selects __Tank__ vs. __Arcade__ Drive Scheme  
-**Digital 11:** Selects Starting Position (__Near Hanging Pole__ vs. __Far From Hanging Pole__)  
-**Digital 12:** Selects Alliance Color (__Red__ vs. __Blue__)
+**Digital 1:** Selects __1__ vs. _2_ Remote Controls   
+**Digital 2:** Selects __Tank__ vs. _Arcade_ Drive Scheme  
+**Digital 11:** Selects Starting Position (Near Hanging Pole vs. Far From Hanging Pole)  
+**Digital 12:** Selects Alliance Color (Red vs. Blue)

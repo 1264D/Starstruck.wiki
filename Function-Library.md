@@ -1,5 +1,3 @@
-#Function Library
-
 ####Table of Contents  
 \- [[JoyClear|Function-Library#joyclear]]  
 \- [[PowerCap|Function-Library#powercap]]  

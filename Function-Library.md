@@ -41,7 +41,7 @@ This functions stops code from setting motor power to a value it cannot handle.
 
       void AngleArm(){
 	     if(AngleToggle == true){
-		   if((SensorValue[Poten1] >= ArmAngle - 40) && (SensorValue[Poten1] <= ArmAngle + 40)) { 
+		   if((SensorValue[Poten1] >= ArmAngle - 40) && (SensorValue[Poten1] <= ArmAngle + 40)) {
 			  motor[Arm1] = 0;
 			  motor[Arm2] = 0;
 			  AngleToggle = false;
@@ -55,4 +55,28 @@ This functions stops code from setting motor power to a value it cannot handle.
 			  motor[Arm2] = -127;
 		   }
 	    }
-       }   
+       } 
+
+-If potentiometer value is equal to requested angle, finish
+-If it is below requested value, increase motor power
+-If it is above requested value, decrease motor power
+
+This function controls the preset angles
+
+###AngleCorrect
+
+       void AngleCorrect(){
+	    RealAngle = SensorValue[Poten2] + 700; 
+	    if((RealAngle >= (SensorValue[Poten1] - 40)) && (RealAngle <= (SensorValue[Poten1] + 40)) && AngleToggle2 == true){ 
+	        AngleToggle2 = false;
+	        motor[Arm1] = 0;
+	    }
+	    else if((RealAngle <= (SensorValue[Poten1] - 40))){ 
+		AngleToggle2 = true;
+		motor[Arm1] = 66;
+	    }
+	    else if((RealAngle >= (SensorValue[Poten1] + 40))){ 
+		AngleToggle2 = true;
+		motor[Arm1] = -66;
+	    }
+        }

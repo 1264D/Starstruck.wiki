@@ -18,6 +18,7 @@
 * Btn8LXmtr2: Preset Hang
 * Btn5U: Strafe Left
 * Btn6U: Strafe Right
+
 ### Arcade Drive (1 Remote)
 * Ch1: Left-Right
 * Ch2: Forward-Back
@@ -29,6 +30,7 @@
 * Btn5D: Rotate Counter Clockwise Slow
 * Btn6U: Rotate Clockwise Fast
 * Btn6D: Rotate Clockwise Slow 
+
 ### Arcade Drive (2 Remotes)
 * Ch1: Left-Right
 * Ch2: Forward-Back

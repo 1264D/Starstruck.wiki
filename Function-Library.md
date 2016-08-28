@@ -18,17 +18,17 @@ This function is used to stop to motors from whining when the joysticks are very
 
 ###PowerCap
 
-     int PowerCap(int motorPower){ //intake joystick position
-	    if(abs(motorPower) <= 127){ //if power value is between 127 & -127 then return actual power
+     int PowerCap(int motorPower){ 
+	    if(abs(motorPower) <= 127){ 
 		 return motorPower;
 	    }
-	    else if(motorPower > 127){ //if above 127, set to 127
+	    else if(motorPower > 127){ 
 		 return 127;
 	    }
-	    else{ //if below -127, set to -127
+	    else{ 
 		 return -127;
 	    }
-    }
+      }
 
 Takes Motor Power input and analyzes value
 -If within range of -127 and 127, then return normal value
@@ -36,3 +36,23 @@ Takes Motor Power input and analyzes value
 -If above 127, then set to 127
 
 This functions stops code from setting motor power to a value it cannot handle.
+
+###AngleArm
+
+      void AngleArm(){
+	     if(AngleToggle == true){
+		   if((SensorValue[Poten1] >= ArmAngle - 40) && (SensorValue[Poten1] <= ArmAngle + 40)) { 
+			  motor[Arm1] = 0;
+			  motor[Arm2] = 0;
+			  AngleToggle = false;
+		   }
+		   if(SensorValue[Poten1] <= ArmAngle - 40){
+			  motor[Arm1] = 127;
+			  motor[Arm2] = 127;
+		   }
+		   if(SensorValue[Poten1] >= ArmAngle + 40){ 
+			  motor[Arm1] = -127;
+			  motor[Arm2] = -127;
+		   }
+	    }
+       }   

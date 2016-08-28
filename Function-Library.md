@@ -1,10 +1,10 @@
 #Function Library
 
 ####Table of Contents  
-\- [[JoyClear|Function-Library#JoyClear]]  
-\- [[PowerCap|Function-Library#PowerCap]]  
-\- [[AngleArm|Function-Library#AngleArm]]  
-\- [[AngleCorrect|Function-Library#AngleCorrect]]
+\- [[JoyClear|Function-Library#joyclear]]  
+\- [[PowerCap|Function-Library#powercap]]  
+\- [[AngleArm|Function-Library#anglearm]]  
+\- [[AngleCorrect|Function-Library#anglecorrect]]
 
 ###JoyClear
 

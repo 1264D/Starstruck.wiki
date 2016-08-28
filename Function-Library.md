@@ -16,7 +16,7 @@
         }
     }
 
-Takes  Joystick input and analyzes value  
+Takes  Joystick input (_origVal_) and analyzes value  
 - If between -10 and 10, returns 0  
 - Otherwise, returns original value  
 
@@ -36,7 +36,7 @@ This function is used to stop to motors from whining when the joysticks are very
 	    }
       }
 
-Takes Motor Power input and analyzes value
+Takes Motor Power input (_motorPower_) and analyzes value
 - If within range of -127 and 127, then return normal value
 - If below -127, then set to -127
 - If above 127, then set to 127

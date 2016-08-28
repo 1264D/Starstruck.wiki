@@ -17,7 +17,7 @@
 **I2C 4:** Back Right Drive Motor IME  
 
 ##Jumpers  
-_Bold is default configuration, italics is jumper in configuration_
+_Bold is default configuration, italics is "jumper in" configuration_
 
 **Digital 1:** Selects __1__ vs. _2_ Remote Controls   
 **Digital 2:** Selects __Tank__ vs. _Arcade_ Drive Scheme  

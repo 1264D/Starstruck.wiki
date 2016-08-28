@@ -69,14 +69,18 @@ This function controls the preset angles
 	      RealAngle = SensorValue[Poten2] + 700; 
 	      if((RealAngle >= (SensorValue[Poten1] - 40)) && (RealAngle <= (SensorValue[Poten1] + 40)) && AngleToggle2 == true){ 
 	            AngleToggle2 = false;
-	            motor[Arm1] = 0;
+	            motor[Arm2] = 0;
 	      }
 	      else if((RealAngle <= (SensorValue[Poten1] - 40))){ 
 		    AngleToggle2 = true;
-		    motor[Arm1] = 66;
+		    motor[Arm2] = 66;
 	      }
 	      else if((RealAngle >= (SensorValue[Poten1] + 40))){ 
 		    AngleToggle2 = true;
-		    motor[Arm1] = -66;
+		    motor[Arm2] = -66;
 	      }
         }
+-Set potentiometer two to similar values of potentiometer 1
+-If the two potentiometers are equal, set motor power back to 0
+-If potentiometer 2 is less than potentiometer 1, then increase motor power of Right Tower
+-If potentiometer 2 is more than potentiometer 1, then decrease motor power of Right Tower

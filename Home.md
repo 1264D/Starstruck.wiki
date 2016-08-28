@@ -3,7 +3,7 @@
 This is the main center of documentation for all code pertaining to the VEX Starstruck game for 1264D.
 You can find:
 + [[Function|Function-library]]/Variable Libraries
-+ Sensor and Motor Port [[Configurations|Configs]]
++ Sensor and Motor Port [[Configurations|Port-Configurations]]
 + Old Robot Documentation
 + And [[more...|wiki-sitemap]]
 

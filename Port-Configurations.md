@@ -15,3 +15,10 @@
 **I2C 2:** Front Right Drive Motor IME  
 **I2C 3:** Back Left Drive Motor IME  
 **I2C 4:** Back Right Drive Motor IME  
+
+##Jumpers
+
+**Digital 1:** Selects __1__ vs. __2__ Remote Controls   
+**Digital 2:** Selects __Tank__ vs. __Arcade__ Drive Scheme  
+**Digital 11:** Selects Starting Position (__Near Hanging Pole__ vs. __Far From Hanging Pole__)  
+**Digital 12:** Selects Alliance Color (__Red__ vs. __Blue__)

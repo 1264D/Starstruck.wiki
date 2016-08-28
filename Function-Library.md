@@ -62,12 +62,12 @@ This functions stops code from setting motor power to a value it cannot handle.
 		   }
 	    }
        } 
-
+ 
 - If potentiometer value is equal to requested angle, finish
 - If it is below requested value, increase motor power
 - If it is above requested value, decrease motor power
 
-This function controls the preset angles
+This function controls the preset arm angles.
 
 ###AngleCorrect
 
@@ -86,7 +86,8 @@ This function controls the preset angles
 		    motor[Arm2] = -66;
 	      }
         }
-- Set potentiometer two to similar values of potentiometer 1
-- If the two potentiometers are equal, set motor power back to 0
-- If potentiometer 2 is less than potentiometer 1, then increase motor power of Right Tower
-- If potentiometer 2 is more than potentiometer 1, then decrease motor power of Right Tower
+
+- Normalize potentiometer values
+- If the two potentiometers are equal, do not affect lift heights
+- If potentiometer 2 is less than potentiometer 1, then raise Right Arm
+- If potentiometer 2 is more than potentiometer 1, then lower Right Arm

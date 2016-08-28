@@ -1,6 +1,6 @@
 _Quick Jump_
 * _Tank: [[1 Remote|Drive-Schemes#tank-drive-1-remote]] [[2 Remotes|Drive-Schemes#tank-drive-2-remotes]]_ 
-* _Arcade: 1 Remote 2 Remotes_
+* _Arcade: [[1 Remote|Drive-Schemes#arcade-drive-1-remote]] [[2 Remotes|Drive-Schemes#arcade-drive-2-remotes]]_
 
 
 ### Tank Drive (1 Remote)
@@ -47,4 +47,3 @@ _Quick Jump_
 * Btn5D: Rotate Counter Clockwise Slow
 * Btn6U: Rotate Clockwise Fast
 * Btn6D: Rotate Clockwise Slow 
-

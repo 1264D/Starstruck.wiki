@@ -66,17 +66,17 @@ This function controls the preset angles
 ###AngleCorrect
 
        void AngleCorrect(){
-	    RealAngle = SensorValue[Poten2] + 700; 
-	    if((RealAngle >= (SensorValue[Poten1] - 40)) && (RealAngle <= (SensorValue[Poten1] + 40)) && AngleToggle2 == true){ 
-	        AngleToggle2 = false;
-	        motor[Arm1] = 0;
-	    }
-	    else if((RealAngle <= (SensorValue[Poten1] - 40))){ 
-		AngleToggle2 = true;
-		motor[Arm1] = 66;
-	    }
-	    else if((RealAngle >= (SensorValue[Poten1] + 40))){ 
-		AngleToggle2 = true;
-		motor[Arm1] = -66;
-	    }
+	      RealAngle = SensorValue[Poten2] + 700; 
+	      if((RealAngle >= (SensorValue[Poten1] - 40)) && (RealAngle <= (SensorValue[Poten1] + 40)) && AngleToggle2 == true){ 
+	            AngleToggle2 = false;
+	            motor[Arm1] = 0;
+	      }
+	      else if((RealAngle <= (SensorValue[Poten1] - 40))){ 
+		    AngleToggle2 = true;
+		    motor[Arm1] = 66;
+	      }
+	      else if((RealAngle >= (SensorValue[Poten1] + 40))){ 
+		    AngleToggle2 = true;
+		    motor[Arm1] = -66;
+	      }
         }

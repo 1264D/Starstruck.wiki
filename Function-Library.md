@@ -1,5 +1,11 @@
 #Function Library
 
+####Table of Contents  
+\- [[JoyClear|Function-Library#JoyClear]]  
+\- [[PowerCap|Function-Library#PowerCap]]  
+\- [[AngleArm|Function-Library#AngleArm]]  
+\- [[AngleCorrect|Function-Library#AngleCorrect]]
+
 ###JoyClear
 
     int JoyClear(int origVal) { 

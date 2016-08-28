@@ -1,5 +1,5 @@
 _Quick Jump_
-* _Tank: [[1 Remote|Drive-Schemes#Tank-Drive-1-Remote]] [[2 Remotes|Drive-Schemes#Tank-Drive-2-Remotes]]_ 
+* _Tank: [[1 Remote|Drive-Schemes#tank-drive-1-remote]] [[2 Remotes|Drive-Schemes#tank-drive-2-remotes]]_ 
 * _Arcade: 1 Remote 2 Remotes_
 
 

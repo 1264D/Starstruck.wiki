@@ -4,6 +4,6 @@
 
 [[Variable Library|Variable-Library]]
 
-[[Port Configurations|Port-Configurations]]
+[[Motor / Sensor Ports|Port-Configurations]]
 
 _[[Sitemap|Wiki-Sitemap]]_

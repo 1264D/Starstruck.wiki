@@ -19,15 +19,15 @@ This function is used to stop to motors from whining when the joysticks are very
 ###PowerCap
 
      int PowerCap(int motorPower){ //intake joystick position
-	if(abs(motorPower) <= 127){ //if power value is between 127 & -127 then return actual power
-		return motorPower;
-	}
-	else if(motorPower > 127){ //if above 127, set to 127
-		return 127;
-	}
-	else{ //if below -127, set to -127
-		return -127;
-	}
+	    if(abs(motorPower) <= 127){ //if power value is between 127 & -127 then return actual power
+		 return motorPower;
+	    }
+	    else if(motorPower > 127){ //if above 127, set to 127
+		 return 127;
+	    }
+	    else{ //if below -127, set to -127
+		 return -127;
+	    }
     }
 
 Takes Motor Power input and analyzes value

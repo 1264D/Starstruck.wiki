@@ -28,7 +28,7 @@ This function is used to stop to motors from whining when the joysticks are very
 	else{ //if below -127, set to -127
 		return -127;
 	}
-}
+     }
 
 Takes Motor Power input and analyzes value
 -If within range of -127 and 127, then return normal value

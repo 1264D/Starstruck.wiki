@@ -1,5 +1,6 @@
 - [[Home Page|Home]]
 - Current Robot Info
     - [[Function Library|Function-Library]]
+    - [[Motor Port Assignments|Motor-Ports]]
     - [[To-do list|To-do-list]]
 - Old Robots

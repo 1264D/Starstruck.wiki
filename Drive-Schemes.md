@@ -1,5 +1,5 @@
 ### Tank Drive (1 Remote)
-* Ch2: Right wheel
+* Ch2: Right Wheels
 * Ch3: Left Wheels
 * Btn8U: Arm Up
 * Btn8D: Arm Down

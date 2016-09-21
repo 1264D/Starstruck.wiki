@@ -6,11 +6,11 @@ _Quick Jump_
 ### Tank Drive (1 Remote)
 * Ch2: Right Wheels
 * Ch3: Left Wheels
-* Btn8U: Arm Up
-* Btn8D: Arm Down
-* Btn8R: Preset Down
-* Btn8L: Preset Up
-* Btn7R: Preset Hang
+* Btn6D: Arm Up
+* Btn5D: Arm Down
+* Btn8D: Preset Down
+* Btn8U: Preset Up
+* Btn8R: Preset Hang
 * Btn5U: Strafe Left
 * Btn6U: Strafe Right
 

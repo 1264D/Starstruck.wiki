@@ -1,11 +1,11 @@
 ####Table of Contents  
-\- [[ArmAngle|#ArmAngle]]  
+\- [[ArmAngle|Variable-Library#ArmAngle]]  
 \- [[AngleToggle|Variable-Library#AngleToggle]]  
 \- [[AngleToggle2|Variable-Library#AngleToggle2]]  
 \- [[RealAngle|Variable-Library#RealAngle]]  
 \- [[autonMoveL|Variable-Library#autonMoveL]]  
 \- [[autonMoveR|Variable-Library#autonMoveR]]  
-\- [[RightJoyMV|#RightJoyMV]]  
+\- [[RightJoyMV|Variable-Library#RightJoyMV]]  
 \- [[RightJoySV|Variable-Library#RightJoySV]]  
 \- [[LeftJoyMV|Variable-Library#LeftJoyMV]]  
 \- [[LeftJoySV|Variable-Library#LeftJoySV]]  

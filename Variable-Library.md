@@ -13,8 +13,8 @@
 \- [[LeftJoySH|Variable-Library#leftjoysh]]  
 \- [[RightJoyMH|Variable-Library#rightjoymh]]  
 \- [[RightJoySH|Variable-Library#rightjoysh]]  
-\- [[batteryMain|Variable-Library#batterymain]]
-\- [[batteryPowerExpander|Variable-Library#batteryPowerExpander]]
+\- [[batteryMain|Variable-Library#batterymain]]  
+\- [[batteryPowerExpander|Variable-Library#batterypowerexpander]]  
 
 ###ArmAngle
 **Datatype:** Integer  

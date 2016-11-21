@@ -2,7 +2,9 @@
 \- [[ArmAngle|Variable-Library#ArmAngle]]  
 \- [[AngleToggle|Variable-Library#AngleToggle]]  
 \- [[AngleToggle2|Variable-Library#AngleToggle2]]  
-\- [[RealAngle|Variable-Library#RealAngle]]  
+\- [[RealAngle|Variable-Library#RealAngle]] 
+\- [[autonMoveL|Variable-Library#autonMoveL]]
+\- [[autonMoveR|Variable-Library#autonMoveR]]
 \- [[RightJoyMV|Variable-Library#RightJoyMV]]  
 \- [[RightJoySV|Variable-Library#RightJoySV]]  
 \- [[LeftJoyMV|Variable-Library#LeftJoyMV]]  
@@ -11,6 +13,8 @@
 \- [[LeftJoySH|Variable-Library#LeftJoySH]]  
 \- [[RightJoyMH|Variable-Library#RightJoyMH]]  
 \- [[RightJoySH|Variable-Library#RightJoySH]]  
+\- [[batteryMain|Variable-Library#batteryMain]]
+\- [[batteryPowerExpander|Variable-Library#batteryPowerExpander]]
 
 ###ArmAngle
 **Datatype:** Integer  
@@ -27,6 +31,14 @@
 ###RealAngle
 **Datatype:** Integer  
 **Use:** Converts second potentiometer value to the same as potentiometer 1
+
+###autonMoveL
+**Datatype:** Integer
+**Use:** Zeros left motor encoder value during autonomous
+
+###autonMoveR
+**Datatype:** Integer
+**Use:** Zeros right motor encoder value during autonomous
 
 ###RightJoyMV
 **Datatype:** Integer  
@@ -58,4 +70,12 @@
 
 ###RightJoySH
 **Datatype:** Integer
-**Use:** Second Controller, Right Joystick, X axis for JoyClear  
+**Use:** Second Controller, Right Joystick, X axis for JoyClear 
+
+###batteryMain
+**Datatype:** String
+**Use:** Main battery voltage for lcd display
+
+###batteryPowerExpander
+**Datatype:** String
+**Use:** Power Expander battery voltage for lcd display

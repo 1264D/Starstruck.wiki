@@ -9,4 +9,4 @@ You can find:
 
 Feel free to look around and learn about the code
 
-######_Made by Team 1264D of Dunwoody High School_
+###### Made by Team 1264D of Dunwoody High School_

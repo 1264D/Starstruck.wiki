@@ -1,10 +1,10 @@
-####Table of Contents  
+#### Table of Contents  
 \- [[JoyClear|Function-Library#joyclear]]  
 \- [[PowerCap|Function-Library#powercap]]  
 \- [[AngleArm|Function-Library#anglearm]]  
 \- [[AngleCorrect|Function-Library#anglecorrect]]
 
-###JoyClear
+### JoyClear
 
     int JoyClear(int origVal) { 
 	    if (abs(origVal) < 10)
@@ -20,7 +20,7 @@ Takes  Joystick input (_origVal_) and analyzes value
 
 This function is used to stop to motors from whining when the joysticks are very near zero.
 
-###PowerCap
+### PowerCap
 
      int PowerCap(int motorPower){ 
 	    if(abs(motorPower) <= 127){ 
@@ -41,7 +41,7 @@ Takes Motor Power input (_motorPower_) and analyzes value
 
 This functions stops code from setting motor power to a value it cannot handle.
 
-###AngleArm
+### AngleArm
 
       void AngleArm(){
 	     if(AngleToggle == true){
@@ -67,7 +67,7 @@ This functions stops code from setting motor power to a value it cannot handle.
 
 This function controls the preset arm angles.
 
-###AngleCorrect
+### AngleCorrect
 
        void AngleCorrect(){
 	      RealAngle = SensorValue[Poten2] + 700; 
